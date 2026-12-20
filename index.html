@@ -1,0 +1,1472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookHaven - The World of Stories</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-book-half"></i>
+                Book<span>Haven.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#books">Our Books</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                </ul>
+
+                <div class="nav-actions">
+
+                    <button class="icon-btn" data-bs-toggle="modal"
+                        data-bs-target="#wishlistModal">
+                        <i class="bi bi-heart"></i>
+                        <span id="wishlistCount">0</span>
+                    </button>
+
+                    <button class="icon-btn" data-bs-toggle="modal"
+                        data-bs-target="#cartModal">
+                        <i class="bi bi-bag"></i>
+                        <span id="cartCount">0</span>
+                    </button>
+
+                    <button class="login-btn" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+                        Login
+                    </button>
+
+                    <button class="signup-btn" data-bs-toggle="modal"
+                        data-bs-target="#signupModal">
+                        Sign Up
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero-section">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 hero-content">
+
+                    <span class="hero-label">
+                        <i class="bi bi-stars"></i>
+                        WELCOME TO BOOKHAVEN
+                    </span>
+
+                    <h1>
+                        Escape Into a
+                        <span>World of Stories.</span>
+                    </h1>
+
+                    <p>
+                        Every book opens a new door. Discover inspiring stories,
+                        explore new ideas and find your next favorite read.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#books" class="primary-btn">
+                            Explore Books
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#categories" class="secondary-btn">
+                            Browse Categories
+                        </a>
+
+                    </div>
+
+                    <div class="hero-stats">
+
+                        <div>
+                            <h3>5K+</h3>
+                            <p>Happy Readers</p>
+                        </div>
+
+                        <div>
+                            <h3>1K+</h3>
+                            <p>Book Collections</p>
+                        </div>
+
+                        <div>
+                            <h3>4.9</h3>
+                            <p>Reader Rating</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-6 hero-image">
+
+                    <div class="image-decoration"></div>
+
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1000"
+                        alt="Beautiful library with books">
+
+                    <div class="floating-card">
+                        <i class="bi bi-bookmark-heart-fill"></i>
+                        <div>
+                            <h6>Find Your Next Read</h6>
+                            <small>Stories worth remembering</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH BAR -->
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <form id="searchForm" class="search-box">
+
+                <i class="bi bi-search"></i>
+
+                <input type="search" id="searchInput"
+                    placeholder="Search books, authors or categories...">
+
+                <button type="submit">Search Books</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section class="categories-section section-padding" id="categories">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="small-heading">EXPLORE COLLECTIONS</span>
+                    <h2>Browse by Category</h2>
+                    <p>Find books that match your interests.</p>
+                </div>
+
+                <a href="#books" class="view-link">
+                    View All Books <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-6 col-lg-3">
+                    <a href="#books" class="category-card category-one"
+                        data-category="Fiction">
+                        <div class="category-icon">
+                            <i class="bi bi-book"></i>
+                        </div>
+                        <h4>Fiction</h4>
+                        <p>Stories & imagination</p>
+                        <i class="bi bi-arrow-up-right category-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <a href="#books" class="category-card category-two"
+                        data-category="Technology">
+                        <div class="category-icon">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h4>Technology</h4>
+                        <p>Learn something new</p>
+                        <i class="bi bi-arrow-up-right category-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <a href="#books" class="category-card category-three"
+                        data-category="Self Development">
+                        <div class="category-icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </div>
+                        <h4>Self Growth</h4>
+                        <p>Become your best self</p>
+                        <i class="bi bi-arrow-up-right category-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <a href="#books" class="category-card category-four"
+                        data-category="Science">
+                        <div class="category-icon">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h4>Science</h4>
+                        <p>Explore discoveries</p>
+                        <i class="bi bi-arrow-up-right category-arrow"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOK COLLECTION -->
+
+    <section class="books-section section-padding" id="books">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="small-heading">HANDPICKED FOR YOU</span>
+                    <h2>Trending This Week</h2>
+                    <p>Popular books our readers absolutely love.</p>
+                </div>
+
+                <a href="#books" class="view-link" id="showAll">
+                    View All <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="book-filters">
+
+                <button class="filter-btn active" data-filter="All">All Books</button>
+                <button class="filter-btn" data-filter="Fiction">Fiction</button>
+                <button class="filter-btn" data-filter="Technology">Technology</button>
+                <button class="filter-btn" data-filter="Self Development">Self Growth</button>
+                <button class="filter-btn" data-filter="Science">Science</button>
+
+            </div>
+
+
+            <div class="row g-4" id="bookList">
+
+
+                <!-- BOOK 1 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Self Development">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+                            <span class="book-badge">BESTSELLER</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+                                alt="Atomic Habits">
+
+                            <button class="wishlist-btn" data-title="Atomic Habits">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">SELF DEVELOPMENT</span>
+                            <h5>Atomic Habits</h5>
+                            <p>James Clear</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.9)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹399</strong>
+                                <del>₹499</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="Atomic Habits" data-price="399">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 2 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Self Development">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+                            <span class="book-badge">POPULAR</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
+     alt="The Psychology of Money">
+
+                            <button class="wishlist-btn" data-title="The Psychology of Money">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">SELF DEVELOPMENT</span>
+                            <h5>The Psychology of Money</h5>
+                            <p>Morgan Housel</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.8)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹360</strong>
+                                <del>₹450</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="The Psychology of Money" data-price="360">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 3 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Fiction">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+                            <span class="book-badge">TRENDING</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
+                                alt="The Alchemist">
+
+                            <button class="wishlist-btn" data-title="The Alchemist">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">FICTION</span>
+                            <h5>The Alchemist</h5>
+                            <p>Paulo Coelho</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.8)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹270</strong>
+                                <del>₹300</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="The Alchemist" data-price="270">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 4 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Technology">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+
+                            <span class="book-badge">NEW ARRIVAL</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"
+                                alt="Clean Code">
+
+                            <button class="wishlist-btn" data-title="Clean Code">
+                                <i class="bi bi-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">TECHNOLOGY</span>
+                            <h5>Clean Code</h5>
+                            <p>Robert C. Martin</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.9)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹550</strong>
+                                <del>₹650</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="Clean Code" data-price="550">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 5 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Self Development">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+
+                            <span class="book-badge">TOP RATED</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780143127741-L.jpg"
+                                alt="Think Like a Monk">
+
+                            <button class="wishlist-btn" data-title="Think Like a Monk">
+                                <i class="bi bi-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">SELF DEVELOPMENT</span>
+                            <h5>Think Like a Monk</h5>
+                            <p>Jay Shetty</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.7)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹375</strong>
+                                <del>₹500</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="Think Like a Monk" data-price="375">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 6 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Fiction">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+
+                            <span class="book-badge">CLASSIC</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
+                                alt="The Great Gatsby">
+
+                            <button class="wishlist-btn" data-title="The Great Gatsby">
+                                <i class="bi bi-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">FICTION</span>
+                            <h5>The Great Gatsby</h5>
+                            <p>F. Scott Fitzgerald</p>
+
+                            <div class="rating">
+                                ★★★★☆ <span>(4.6)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹255</strong>
+                                <del>₹300</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="The Great Gatsby" data-price="255">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 7 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Science">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+
+                            <span class="book-badge">EDITOR'S PICK</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg"
+                                alt="A Brief History of Time">
+
+                            <button class="wishlist-btn" data-title="A Brief History of Time">
+                                <i class="bi bi-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">SCIENCE</span>
+                            <h5>A Brief History of Time</h5>
+                            <p>Stephen Hawking</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.8)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹320</strong>
+                                <del>₹400</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="A Brief History of Time" data-price="320">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOOK 8 -->
+
+                <div class="col-6 col-md-4 col-lg-3 book-column"
+                    data-category="Technology">
+
+                    <div class="book-card">
+
+                        <div class="book-image">
+
+                            <span class="book-badge">RECOMMENDED</span>
+
+                            <img src="https://covers.openlibrary.org/b/isbn/9781491957660-L.jpg"
+                                alt="Learning Python">
+
+                            <button class="wishlist-btn" data-title="Learning Python">
+                                <i class="bi bi-heart"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="book-info">
+
+                            <span class="book-category">TECHNOLOGY</span>
+                            <h5>Learning Python</h5>
+                            <p>Mark Lutz</p>
+
+                            <div class="rating">
+                                ★★★★★ <span>(4.7)</span>
+                            </div>
+
+                            <div class="book-price">
+                                <strong>₹620</strong>
+                                <del>₹750</del>
+                            </div>
+
+                            <button class="add-cart-btn"
+                                data-title="Learning Python" data-price="620">
+                                <i class="bi bi-bag-plus"></i> Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p id="noBooks" class="text-center mt-5" style="display:none;">
+                No books found. Try another search.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SPECIAL BANNER -->
+
+    <section class="quote-section">
+
+        <div class="container">
+
+            <div class="quote-content">
+
+                <span>THE BEAUTY OF READING</span>
+
+                <h2>
+                    "A reader lives a thousand lives before he dies."
+                </h2>
+
+                <p>Discover a new world with every page you turn.</p>
+
+                <a href="#books" class="primary-btn">
+                    Find Your Next Story
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section section-padding" id="about">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+
+                    <img class="about-image"
+                        src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=1000"
+                        alt="Person reading a book">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <span class="small-heading">OUR STORY</span>
+
+                    <h2>More Than Books.<br>
+                        A Place for Dreamers.</h2>
+
+                    <p>
+                        At BookHaven, we believe books have the power to change
+                        the way we think, feel and see the world.
+                    </p>
+
+                    <p>
+                        Our mission is to bring readers closer to wonderful
+                        stories, valuable knowledge and unforgettable ideas.
+                    </p>
+
+                    <a href="#books" class="primary-btn">
+                        Discover Our Books
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+
+    <section class="newsletter-section">
+
+        <div class="container">
+
+            <div class="newsletter-box">
+
+                <div>
+                    <span>JOIN OUR READING COMMUNITY</span>
+                    <h2>Stories Worth Sharing.</h2>
+                    <p>Get book recommendations and special offers.</p>
+                </div>
+
+                <form id="newsletterForm">
+
+                    <input type="email" id="newsletterEmail"
+                        placeholder="Enter your email address" required>
+
+                    <button type="submit">
+                        Subscribe <i class="bi bi-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+
+                    <a class="footer-logo" href="#">
+                        <i class="bi bi-book-half"></i>
+                        Book<span>Haven.</span>
+                    </a>
+
+                    <p>
+                        A little corner of the world where every book
+                        opens a new adventure.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-lg-2">
+
+                    <h5>Explore</h5>
+
+                    <a href="#">Home</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#books">Our Books</a>
+                    <a href="#about">About Us</a>
+
+                </div>
+
+
+                <div class="col-6 col-lg-2">
+
+                    <h5>Categories</h5>
+
+                    <a href="#books">Fiction</a>
+                    <a href="#books">Technology</a>
+                    <a href="#books">Science</a>
+                    <a href="#books">Self Growth</a>
+
+                </div>
+
+
+                <div class="col-lg-4">
+
+                    <h5>Contact Us</h5>
+
+                    <p><i class="bi bi-envelope"></i> Deepika@gmail.com</p>
+                    <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-geo-alt"></i> India</p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+                <p>© 2026 BookHaven. All Rights Reserved.</p>
+                <p>Made with <i class="bi bi-heart-fill"></i> for book lovers.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- LOGIN MODAL -->
+
+    <div class="modal fade" id="loginModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content custom-modal">
+
+                <div class="modal-header">
+                    <h5>Welcome Back!</h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <p>Continue your reading journey with BookHaven.</p>
+
+                    <form id="loginForm">
+
+                        <label>Email Address</label>
+                        <input type="email" class="form-control mb-3"
+                            placeholder="Enter your email" required>
+
+                        <label>Password</label>
+                        <input type="password" class="form-control mb-4"
+                            placeholder="Enter your password" required>
+
+                        <button class="modal-submit" type="submit">
+                            Login to Your Account
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SIGNUP MODAL -->
+
+    <div class="modal fade" id="signupModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content custom-modal">
+
+                <div class="modal-header">
+                    <h5>Create Your Account</h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <p>Join our community of passionate readers.</p>
+
+                    <form id="signupForm">
+
+                        <label>Full Name</label>
+                        <input type="text" class="form-control mb-3"
+                            placeholder="Enter your name" required>
+
+                        <label>Email Address</label>
+                        <input type="email" class="form-control mb-3"
+                            placeholder="Enter your email" required>
+
+                        <label>Password</label>
+                        <input type="password" class="form-control mb-3"
+                            placeholder="Create password" required>
+
+                        <label>Confirm Password</label>
+                        <input type="password" class="form-control mb-4"
+                            placeholder="Confirm password" required>
+
+                        <button class="modal-submit" type="submit">
+                            Create Account
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- WISHLIST MODAL -->
+
+    <div class="modal fade" id="wishlistModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content custom-modal">
+
+                <div class="modal-header">
+                    <h5><i class="bi bi-heart-fill"></i> My Wishlist</h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body" id="wishlistItems">
+                    <p class="empty-message">Your wishlist is empty.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CART MODAL -->
+
+    <div class="modal fade" id="cartModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content custom-modal">
+
+                <div class="modal-header">
+                    <h5><i class="bi bi-bag"></i> My Shopping Cart</h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div id="cartItems">
+                        <p class="empty-message">Your cart is empty.</p>
+                    </div>
+
+                    <hr>
+
+                    <div class="cart-total">
+                        <h5>Total Amount</h5>
+                        <h4 id="cartTotal">₹0</h4>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- TOAST -->
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+        <div id="bookToast" class="toast">
+
+            <div class="toast-header">
+                <strong class="me-auto">📚 BookHaven</strong>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="toast"></button>
+            </div>
+
+            <div class="toast-body" id="toastMessage">
+                Welcome to BookHaven!
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOOTSTRAP JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- CUSTOM JAVASCRIPT -->
+
+    <script>
+
+        // CART AND WISHLIST ARRAYS
+
+        let cart = [];
+        let wishlist = [];
+
+
+        // TOAST MESSAGE
+
+        function showToast(message) {
+
+            document.getElementById("toastMessage").innerText = message;
+
+            let toastElement = document.getElementById("bookToast");
+
+            let toast = bootstrap.Toast.getOrCreateInstance(toastElement);
+
+            toast.show();
+
+        }
+
+
+        // ADD TO CART
+
+        document.querySelectorAll(".add-cart-btn").forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                let title = this.dataset.title;
+                let price = Number(this.dataset.price);
+
+                cart.push({
+                    title: title,
+                    price: price
+                });
+
+                updateCart();
+
+                showToast(title + " added to your cart!");
+
+            });
+
+        });
+
+
+        // UPDATE CART
+
+        function updateCart() {
+
+            let cartItems = document.getElementById("cartItems");
+
+            let total = 0;
+
+            document.getElementById("cartCount").innerText = cart.length;
+
+            if (cart.length === 0) {
+
+                cartItems.innerHTML =
+                    '<p class="empty-message">Your cart is empty.</p>';
+
+            } else {
+
+                cartItems.innerHTML = "";
+
+                cart.forEach((item, index) => {
+
+                    total += item.price;
+
+                    cartItems.innerHTML += `
+
+                        <div class="cart-item">
+
+                            <div>
+                                <h6>${item.title}</h6>
+                                <p>₹${item.price}</p>
+                            </div>
+
+                            <button class="remove-btn"
+                                onclick="removeCartItem(${index})">
+                                <i class="bi bi-trash"></i>
+                            </button>
+
+                        </div>
+
+                    `;
+
+                });
+
+            }
+
+            document.getElementById("cartTotal").innerText = "₹" + total;
+
+        }
+
+
+        // REMOVE CART ITEM
+
+        function removeCartItem(index) {
+
+            cart.splice(index, 1);
+
+            updateCart();
+
+            showToast("Book removed from cart!");
+
+        }
+
+
+        // ADD TO WISHLIST
+
+        document.querySelectorAll(".wishlist-btn").forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                let title = this.dataset.title;
+
+                if (!wishlist.includes(title)) {
+
+                    wishlist.push(title);
+
+                    this.classList.add("selected");
+
+                    this.querySelector("i").className = "bi bi-heart-fill";
+
+                    updateWishlist();
+
+                    showToast(title + " added to wishlist!");
+
+                } else {
+
+                    wishlist = wishlist.filter(item => item !== title);
+
+                    this.classList.remove("selected");
+
+                    this.querySelector("i").className = "bi bi-heart";
+
+                    updateWishlist();
+
+                    showToast("Book removed from wishlist!");
+
+                }
+
+            });
+
+        });
+
+
+        // UPDATE WISHLIST
+
+        function updateWishlist() {
+
+            let wishlistItems = document.getElementById("wishlistItems");
+
+            document.getElementById("wishlistCount").innerText = wishlist.length;
+
+            if (wishlist.length === 0) {
+
+                wishlistItems.innerHTML =
+                    '<p class="empty-message">Your wishlist is empty.</p>';
+
+            } else {
+
+                wishlistItems.innerHTML = "";
+
+                wishlist.forEach((item, index) => {
+
+                    wishlistItems.innerHTML += `
+
+                        <div class="cart-item">
+
+                            <h6>❤️ ${item}</h6>
+
+                            <button class="remove-btn"
+                                onclick="removeWishlistItem(${index})">
+                                <i class="bi bi-trash"></i>
+                            </button>
+
+                        </div>
+
+                    `;
+
+                });
+
+            }
+
+        }
+
+
+        // REMOVE WISHLIST ITEM
+
+        function removeWishlistItem(index) {
+
+            let removedBook = wishlist[index];
+
+            wishlist.splice(index, 1);
+
+            document.querySelectorAll(".wishlist-btn").forEach(button => {
+
+                if (button.dataset.title === removedBook) {
+
+                    button.classList.remove("selected");
+
+                    button.querySelector("i").className = "bi bi-heart";
+
+                }
+
+            });
+
+            updateWishlist();
+
+            showToast("Book removed from wishlist!");
+
+        }
+
+
+        // FILTER BOOKS
+
+        function filterBooks(category) {
+
+            let books = document.querySelectorAll(".book-column");
+
+            let visibleCount = 0;
+
+            books.forEach(book => {
+
+                let bookCategory = book.dataset.category;
+
+                if (category === "All" || bookCategory === category) {
+
+                    book.style.display = "";
+
+                    visibleCount++;
+
+                } else {
+
+                    book.style.display = "none";
+
+                }
+
+            });
+
+            document.getElementById("noBooks").style.display =
+                visibleCount === 0 ? "block" : "none";
+
+        }
+
+
+        document.querySelectorAll(".filter-btn").forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                document.querySelectorAll(".filter-btn").forEach(btn => {
+                    btn.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+                filterBooks(this.dataset.filter);
+
+            });
+
+        });
+
+
+        // CATEGORY CARD CLICK
+
+        document.querySelectorAll(".category-card").forEach(card => {
+
+            card.addEventListener("click", function () {
+
+                let category = this.dataset.category;
+
+                document.querySelectorAll(".filter-btn").forEach(btn => {
+
+                    btn.classList.toggle(
+                        "active",
+                        btn.dataset.filter === category
+                    );
+
+                });
+
+                filterBooks(category);
+
+            });
+
+        });
+
+
+        // VIEW ALL BOOKS
+
+        document.getElementById("showAll").addEventListener("click", function () {
+
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+
+                btn.classList.toggle("active", btn.dataset.filter === "All");
+
+            });
+
+            filterBooks("All");
+
+        });
+
+
+        // SEARCH BOOKS
+
+        document.getElementById("searchForm").addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            let searchValue = document.getElementById("searchInput")
+                .value.trim().toLowerCase();
+
+            let books = document.querySelectorAll(".book-column");
+
+            let count = 0;
+
+            books.forEach(book => {
+
+                let title = book.querySelector("h5").innerText.toLowerCase();
+
+                let author = book.querySelector(".book-info p")
+                    .innerText.toLowerCase();
+
+                let category = book.dataset.category.toLowerCase();
+
+                let match = title.includes(searchValue) ||
+                    author.includes(searchValue) ||
+                    category.includes(searchValue);
+
+                book.style.display = match ? "" : "none";
+
+                if (match) count++;
+
+            });
+
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            document.getElementById("noBooks").style.display =
+                count === 0 ? "block" : "none";
+
+            document.getElementById("books").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        });
+
+
+        // LOGIN FORM
+
+        document.getElementById("loginForm").addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            let modal = bootstrap.Modal.getInstance(
+                document.getElementById("loginModal")
+            );
+
+            modal.hide();
+
+            this.reset();
+
+            showToast("Login form submitted successfully!");
+
+        });
+
+
+        // SIGNUP FORM
+
+        document.getElementById("signupForm").addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            let passwords = this.querySelectorAll('input[type="password"]');
+
+            if (passwords[0].value !== passwords[1].value) {
+
+                showToast("Passwords do not match!");
+
+                return;
+
+            }
+
+            let modal = bootstrap.Modal.getInstance(
+                document.getElementById("signupModal")
+            );
+
+            modal.hide();
+
+            this.reset();
+
+            showToast("Account registration submitted successfully!");
+
+        });
+
+
+        // NEWSLETTER
+
+        document.getElementById("newsletterForm").addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            let email = document.getElementById("newsletterEmail").value;
+
+            showToast("Thank you for subscribing!");
+
+            this.reset();
+
+        });
+
+    </script>
+
+</body>
+
+</html>
